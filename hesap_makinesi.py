@@ -2,6 +2,11 @@
 sayi1 = float(input("İlk sayıyı girin: "))
 sayi2 = float(input("İkinci sayıyı girin: "))
 
+# acik kaynak kodu yoktur, bu kodu istediğiniz gibi değiştirebilirsiniz.1
+# acik kaynak kodu yoktur, bu kodu istediğiniz gibi değiştirebilirsiniz.2
+# acik kaynak kodu yoktur, bu kodu istediğiniz gibi değiştirebilirsiniz.3
+
+
 print("işlemler")
 print("1:toplama")
 print("2:çıkarma")
